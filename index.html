@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="CamScript - The Invisible Teleprompter for Mac. Read your scripts while looking at the camera, invisible to your audience during screen sharing.">
+    <meta name="keywords"
+        content="teleprompter, mac teleprompter, invisible teleprompter, screen sharing teleprompter, presentation tool, prompter app, speech teleprompter, autocue mac, video recording teleprompter, streaming teleprompter, zoom teleprompter, obs teleprompter, voice activated teleprompter, offline teleprompter">
+    <meta name="author" content="Adrian Eberhardt">
+    <title>CamScript | The Invisible Teleprompter for Mac</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <img src="assets/logo ohne hintergrund.png" alt="CamScript Logo" style="height: 32px; width: auto;"
+                    class="me-2">
+                CamScript
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#how-it-works">How it works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#use-cases">Use Cases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-2"
+                            href="https://oxadd1.github.io/adrianeberhardt.github.io/" target="_blank">
+                            <img src="assets/logo.png" alt="Adrian Eberhardt" style="height: 24px; border-radius: 50%;">
+                            Adrian Eberhardt
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a href="[LINK_EINFÜGEN]" class="btn btn-primary rounded-pill px-4">Download</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h1 class="display-3 fw-bold mb-3 animate-up">The <span class="text-gradient">Invisible</span>
+                        Teleprompter</h1>
+                    <div class="mb-4 animate-up delay-1">
+                        <img src="assets/AppIcon.png" alt="CamScript App Icon"
+                            style="width: 120px; height: 120px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0,0,0,0.3);">
+                    </div>
+                    <p class="lead mb-5 text-light opacity-75 animate-up delay-1">
+                        Read your script while maintaining eye contact. <br>
+                        Completely invisible to your audience during Zoom, Teams, or OBS screen sharing.
+                    </p>
+                    <div class="d-flex justify-content-center gap-3 animate-up delay-2">
+                        <a href="[LINK_EINFÜGEN]" class="btn btn-primary btn-lg rounded-pill px-5">
+                            <i class="fab fa-apple me-2"></i>Download for Mac
+                        </a>
+                        <a href="#how-it-works" class="btn btn-outline-light btn-lg rounded-pill px-5">
+                            Learn More
+                        </a>
+                    </div>
+                    <div class="mt-5 animate-up delay-3 hero-image-container">
+                        <!-- Placeholder for App Screenshot/GIF -->
+                        <div class="placeholder-glow rounded-4 overflow-hidden shadow-lg"
+                            style="aspect-ratio: 16/9; background: #222;">
+                            <div class="d-flex align-items-center justify-content-center h-100 text-secondary">
+                                <div class="text-center">
+                                    <i class="fas fa-desktop fa-5x mb-3"></i>
+                                    <p>App Screenshot / Demo GIF</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem/Solution Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="glass-card p-4 h-100 text-center border-danger-subtle">
+                        <div class="icon-box bg-danger bg-opacity-10 text-danger mx-auto mb-3">
+                            <i class="fas fa-eye-slash fa-2x"></i>
+                        </div>
+                        <h3>The Problem</h3>
+                        <p class="text-secondary">Sticky notes cover your screen. Outline documents look unprofessional
+                            during screen share. Looking down at notes breaks connection.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="glass-card p-4 h-100 text-center border-success-subtle">
+                        <div class="icon-box bg-success bg-opacity-10 text-success mx-auto mb-3">
+                            <i class="fas fa-check fa-2x"></i>
+                        </div>
+                        <h3>The Solution</h3>
+                        <p class="text-secondary">CamScript overlays your text directly on screen but remains 100%
+                            invisible to screen sharing tools. Only YOU see it.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold"><span class="text-gradient">Powerful</span> Features</h2>
+                <p class="lead text-secondary">Everything you need for professional presentations.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Invisible -->
+                <div class="col-md-4">
+                    <div class="glass-card p-4 h-100">
+                        <div class="icon-box bg-primary bg-opacity-10 text-primary mb-3">
+                            <i class="fas fa-ghost fa-2x"></i>
+                        </div>
+                        <h4>Invisible to Others</h4>
+                        <p class="text-secondary">Zoom, Teams, Meet, OBS, Discord - none of them can see your script
+                            overlay.</p>
+                    </div>
+                </div>
+                <!-- Smart Scroll -->
+                <div class="col-md-4">
+                    <div class="glass-card p-4 h-100">
+                        <div class="icon-box bg-info bg-opacity-10 text-info mb-3">
+                            <i class="fas fa-computer-mouse fa-2x"></i>
+                        </div>
+                        <h4>Smart Scrolling</h4>
+                        <p class="text-secondary">3 Modes: Manual speed control, Auto-Scroll with adjustable speed, or
+                            Voice-Activated.</p>
+                    </div>
+                </div>
+                <!-- Voice Control -->
+                <div class="col-md-4">
+                    <div class="glass-card p-4 h-100">
+                        <div class="icon-box bg-purple bg-opacity-10 text-purple mb-3">
+                            <i class="fas fa-microphone-lines fa-2x"></i>
+                        </div>
+                        <h4>Voice Activated</h4>
+                        <p class="text-secondary">The script listens to you and scrolls automatically as you speak. 100%
+                            Offline processing.</p>
+                    </div>
+                </div>
+                <!-- Markdown -->
+                <div class="col-md-4">
+                    <div class="glass-card p-4 h-100">
+                        <div class="icon-box bg-warning bg-opacity-10 text-warning mb-3">
+                            <i class="fab fa-markdown fa-2x"></i>
+                        </div>
+                        <h4>Markdown Support</h4>
+                        <p class="text-secondary">Format your scripts with headers, bold, italics, lists, and quotes for
+                            better readability.</p>
+                    </div>
+                </div>
+                <!-- Script Management -->
+                <div class="col-md-4">
+                    <div class="glass-card p-4 h-100">
+                        <div class="icon-box bg-success bg-opacity-10 text-success mb-3">
+                            <i class="fas fa-folder-open fa-2x"></i>
+                        </div>
+                        <h4>Script Manager</h4>
+                        <p class="text-secondary">Save, organize, and switch between multiple scripts instantly.
+                            Auto-save included.</p>
+                    </div>
+                </div>
+                <!-- Privacy -->
+                <div class="col-md-4">
+                    <div class="glass-card p-4 h-100">
+                        <div class="icon-box bg-danger bg-opacity-10 text-danger mb-3">
+                            <i class="fas fa-shield-halved fa-2x"></i>
+                        </div>
+                        <h4>100% Private</h4>
+                        <p class="text-secondary">Offline speech recognition (Apple On-Device). No data ever leaves your
+                            Mac.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-5 bg-glass-dark">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">How It Works</h2>
+            </div>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="step-list">
+                        <div class="d-flex mb-4">
+                            <div class="step-number me-3">1</div>
+                            <div>
+                                <h5>Create or Paste Script</h5>
+                                <p class="text-secondary">Write your script using Markdown or paste it from your notes.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="step-number me-3">2</div>
+                            <div>
+                                <h5>Position Window</h5>
+                                <p class="text-secondary">Place the CamScript window right under your webcam for natural
+                                    eye contact.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="step-number me-3">3</div>
+                            <div>
+                                <h5>Start Sharing</h5>
+                                <p class="text-secondary">Share your screen on Zoom/Teams. CamScript stays invisible to
+                                    them.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex">
+                            <div class="step-number me-3">4</div>
+                            <div>
+                                <h5>Present!</h5>
+                                <p class="text-secondary">Activate scrolling (Voice or Auto) and deliver a perfect
+                                    presentation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <!-- Placeholder for UI illustration -->
+                    <div class="glass-card p-5 text-center"
+                        style="min-height: 400px; display: grid; place-items: center;">
+                        <i class="fas fa-laptop-file fa-5x text-secondary opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section id="use-cases" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Who is it for?</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <i class="fab fa-youtube fa-3x text-danger mb-3"></i>
+                        <h5>Creators</h5>
+                        <p class="text-secondary smaller">Record videos without looking away from the lens.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <i class="fas fa-chalkboard-user fa-3x text-info mb-3"></i>
+                        <h5>Educators</h5>
+                        <p class="text-secondary smaller">Deliver structured online lessons seamlessly.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <i class="fas fa-business-time fa-3x text-primary mb-3"></i>
+                        <h5>Professionals</h5>
+                        <p class="text-secondary smaller">Pitch decks and quarterly reports with confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="glass-card p-5 text-center">
+                <i class="fas fa-user-shield fa-4x text-gradient mb-4"></i>
+                <h2 class="fw-bold">Privacy First</h2>
+                <p class="lead text-secondary mb-4">
+                    CamScript is built with privacy at its core. Speech recognition happens entirely on your device
+                    using Apple's Neural Engine.
+                    <br>No cloud processing. No internet required. Zero tracking.
+                </p>
+                <div class="d-flex justify-content-center gap-4 flex-wrap text-secondary">
+                    <span><i class="fas fa-wifi me-2"></i>Works Offline</span>
+                    <span><i class="fas fa-server me-2"></i>No Servers</span>
+                    <span><i class="fas fa-ban me-2"></i>No Account Needed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="py-5 text-center">
+        <div class="container">
+            <h2 class="display-4 fw-bold mb-4">Ready to upgrade your presentations?</h2>
+            <p class="mb-5 text-secondary">Requires macOS 14.0 Sonoma or later.</p>
+            <a href="[LINK_EINFÜGEN]" class="btn btn-primary btn-lg rounded-pill px-5 shadow-lg">
+                <i class="fab fa-apple me-2"></i>Download on App Store
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-5 mt-5 border-top border-secondary border-opacity-25">
+        <div class="container">
+            <div class="row gy-4 border-bottom border-secondary border-opacity-10 pb-5">
+                <div class="col-md-6">
+                    <h5 class="fw-bold mb-3">CamScript</h5>
+                    <p class="text-secondary small">The invisible teleprompter for professionals.</p>
+                    <div class="d-flex gap-3">
+                        <a href="mailto:camscript@gmx.de" class="text-secondary hover-white"><i
+                                class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h6 class="fw-bold mb-3 text-uppercase small ls-1">Legal</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="html/impressum.html"
+                                class="text-secondary text-decoration-none hover-white">Impressum</a></li>
+                        <li><a href="html/datenschutz.html"
+                                class="text-secondary text-decoration-none hover-white">Privacy Policy (Web)</a></li>
+                        <li><a href="html/privacy.html" class="text-secondary text-decoration-none hover-white">Privacy
+                                Policy (App)</a></li>
+                        <li><a href="html/terms.html" class="text-secondary text-decoration-none hover-white">Terms of
+                                Use</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top border-secondary border-opacity-10">
+                <p class="text-secondary small mb-0">&copy; 2026 Adrian Eberhardt. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
